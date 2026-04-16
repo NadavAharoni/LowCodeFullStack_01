@@ -29,8 +29,9 @@
   "key": "jq8tcognla",
   "leftColumn": 0,
   "mapCenter": {
-    "lat": 40.7128,
-    "long": -74.006
+    "lat": 32.0852999,
+    "long": 34.78176759999999,
+    "title": "Tel Aviv-Yafo, Israel"
   },
   "minWidth": 450,
   "mobileBottomRow": 73,
@@ -49,5 +50,5 @@
   "version": 1,
   "widgetId": "mn7yvksx11",
   "widgetName": "Map1",
-  "zoomLevel": 50
+  "zoomLevel": 5
 }
