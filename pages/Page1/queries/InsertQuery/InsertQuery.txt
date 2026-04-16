@@ -1,0 +1,20 @@
+INSERT INTO public."cities" (
+	"name",
+	"country",
+	"country_code",
+	"region",
+	"latitude",
+	"longitude",
+	"population",
+	"is_capital",
+	"timezone")
+VALUES (
+	'{{insert_form.formData.name}}',
+	'{{insert_form.formData.country}}',
+	'{{insert_form.formData.country_code}}',
+	'{{insert_form.formData.region}}',
+	'{{insert_form.formData.latitude}}',
+	'{{insert_form.formData.longitude}}',
+	'{{insert_form.formData.population}}',
+	'{{insert_form.formData.is_capital}}',
+	'{{insert_form.formData.timezone}}');

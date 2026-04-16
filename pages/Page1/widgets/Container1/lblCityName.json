@@ -1,0 +1,30 @@
+{
+  "animateLoading": false,
+  "bottomRow": 5,
+  "dynamicBindingPathList": [
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fontSize": "1.25rem",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "overflow": "NONE",
+  "parentColumnSpace": 2.09375,
+  "parentId": "giqkyeclp4",
+  "parentRowSpace": 10,
+  "rightColumn": 64,
+  "shouldScroll": false,
+  "text": "{{Map1.selectedMarker ? Map1.selectedMarker.title : 'Select a city'}}",
+  "textAlign": "LEFT",
+  "textSize": "0.875rem",
+  "topRow": 0,
+  "truncateButtonColor": "#FFA500",
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "gg8lsil0tk",
+  "widgetName": "lblCityName"
+}

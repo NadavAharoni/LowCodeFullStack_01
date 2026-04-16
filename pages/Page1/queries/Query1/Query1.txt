@@ -1,0 +1,13 @@
+SELECT 
+  CASE 
+	    WHEN region = 'North America' THEN 'NA'
+			    WHEN region = 'South America' THEN 'SA'
+					    WHEN region = 'Europe' THEN 'EU'
+							    WHEN region IN ('Asia Pacific', 'Middle East') THEN 'AS'
+									    WHEN region = 'Africa' THEN 'AF'
+											    WHEN region = 'Oceania' THEN 'AU'
+													    ELSE region
+															  END as map_id,
+																  SUM(population) as total_population
+																	FROM public.cities
+																	GROUP BY map_id

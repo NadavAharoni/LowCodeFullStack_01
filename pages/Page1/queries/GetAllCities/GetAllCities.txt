@@ -1,0 +1,4 @@
+SELECT id, name, country, country_code, region, latitude, longitude, population, is_capital, timezone
+FROM public.cities
+WHERE latitude IS NOT NULL AND longitude IS NOT NULL
+ORDER BY id

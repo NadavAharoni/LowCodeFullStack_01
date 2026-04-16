@@ -1,0 +1,29 @@
+{
+  "animateLoading": false,
+  "bottomRow": 29,
+  "dynamicBindingPathList": [
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fontStyle": "",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "overflow": "NONE",
+  "parentColumnSpace": 2.09375,
+  "parentId": "giqkyeclp4",
+  "parentRowSpace": 10,
+  "rightColumn": 64,
+  "shouldScroll": false,
+  "text": "{{Map1.selectedMarker ? '📌 ' + Map1.selectedMarker.lat.toFixed(2) + '°, ' + Map1.selectedMarker.long.toFixed(2) + '°' : ''}}",
+  "textAlign": "LEFT",
+  "textSize": "0.875rem",
+  "topRow": 25,
+  "truncateButtonColor": "#FFA500",
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "8t6zxu741t",
+  "widgetName": "lblCoords"
+}

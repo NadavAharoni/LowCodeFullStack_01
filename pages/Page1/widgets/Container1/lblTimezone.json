@@ -1,0 +1,29 @@
+{
+  "animateLoading": false,
+  "bottomRow": 25,
+  "dynamicBindingPathList": [
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fontStyle": "",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "overflow": "NONE",
+  "parentColumnSpace": 2.09375,
+  "parentId": "giqkyeclp4",
+  "parentRowSpace": 10,
+  "rightColumn": 64,
+  "shouldScroll": false,
+  "text": "{{Map1.selectedMarker ? '🕐 ' + (GetAllCities.data.find(c => c.name === Map1.selectedMarker.title) || {}).timezone : ''}}",
+  "textAlign": "LEFT",
+  "textSize": "0.875rem",
+  "topRow": 21,
+  "truncateButtonColor": "#FFA500",
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "gwapwph6qf",
+  "widgetName": "lblTimezone"
+}

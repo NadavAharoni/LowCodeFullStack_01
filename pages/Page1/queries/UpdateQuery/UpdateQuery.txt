@@ -1,0 +1,11 @@
+UPDATE public."cities" SET
+		"name" = '{{update_form.fieldState.name.isVisible ? update_form.formData.name : update_form.sourceData.name}}',
+		"country" = '{{update_form.fieldState.country.isVisible ? update_form.formData.country : update_form.sourceData.country}}',
+    "country_code" = '{{update_form.fieldState.country_code.isVisible ? update_form.formData.country_code : update_form.sourceData.country_code}}',
+		"region" = '{{update_form.fieldState.region.isVisible ? update_form.formData.region : update_form.sourceData.region}}',
+		"latitude" = '{{update_form.fieldState.latitude.isVisible ? update_form.formData.latitude : update_form.sourceData.latitude}}',
+		"longitude" = '{{update_form.fieldState.longitude.isVisible ? update_form.formData.longitude : update_form.sourceData.longitude}}',
+		"population" = '{{update_form.fieldState.population.isVisible ? update_form.formData.population : update_form.sourceData.population}}',
+		"is_capital" = '{{update_form.fieldState.is_capital.isVisible ? update_form.formData.is_capital : update_form.sourceData.is_capital}}',
+		"timezone" = '{{update_form.fieldState.timezone.isVisible ? update_form.formData.timezone : update_form.sourceData.timezone}}'
+WHERE "id" = {{data_table.selectedRow.id}};

@@ -1,0 +1,65 @@
+{
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 32,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "colorRange": [
+    {
+      "code": "#FFD74D",
+      "maxValue": 1,
+      "minValue": 0.5
+    },
+    {
+      "code": "#FB8C00",
+      "maxValue": 2,
+      "minValue": 1
+    },
+    {
+      "code": "#E65100",
+      "maxValue": 3,
+      "minValue": 2
+    }
+  ],
+  "data": "{{Query1.data.map(row => ({id: row.map_id, value: row.total_population}))}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "data"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "isCanvas": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "k4vlevlcy6",
+  "leftColumn": 25,
+  "mapTitle": "Global Population",
+  "mapType": "WORLD",
+  "minWidth": 450,
+  "mobileBottomRow": 32,
+  "mobileLeftColumn": 17,
+  "mobileRightColumn": 41,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "parentColumnSpace": 17.9375,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 49,
+  "showLabels": true,
+  "topRow": 0,
+  "type": "MAP_CHART_WIDGET",
+  "version": 1,
+  "widgetId": "vvdx2289pm",
+  "widgetName": "MapChart1"
+}
